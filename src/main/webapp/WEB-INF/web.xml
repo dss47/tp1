@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app
+	version="4.0"
+	xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+	xmlns:javaee="http://xmlns.jcp.org/xml/ns/javaee"
+	xmlns:xml="http://www.w3.org/XML/1998/namespace"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_4_0.xsd">
+	<display-name>Archetype Created Web Application</display-name>
+	<servlet>
+		<servlet-name>authentification</servlet-name>
+		<servlet-class>tp1.servlets.AuthentificationServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>authentification</servlet-name>
+		<url-pattern>/authentification</url-pattern>
+	</servlet-mapping>
+
+	<servlet>
+		<servlet-name>accueil</servlet-name>
+		<servlet-class>tp1.servlets.AccueilServlet</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>accueil</servlet-name>
+		<url-pattern>/accueil</url-pattern>
+	</servlet-mapping>
+
+	<servlet>
+		<servlet-name>servlet-principale</servlet-name>
+		<servlet-class>tp1.servlets.ServletPrincipale</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>servlet-principale</servlet-name>
+		<url-pattern>/servlet-principale</url-pattern>
+	</servlet-mapping>
+
+	<servlet>
+		<servlet-name>servlet-secondaire</servlet-name>
+		<servlet-class>tp1.servlets.ServletSecondaire</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>servlet-secondaire</servlet-name>
+		<url-pattern>/servlet-secondaire</url-pattern>
+	</servlet-mapping>
+	
+	<servlet>
+		<servlet-name>session</servlet-name>
+		<servlet-class>tp1.servlets.ServletSession</servlet-class>
+	</servlet>
+	<servlet-mapping>
+		<servlet-name>session</servlet-name>
+		<url-pattern>/session</url-pattern>
+	</servlet-mapping>
+</web-app>

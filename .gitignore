@@ -1,0 +1,6 @@
+target/
+*.war
+*.class
+*.pdf
+bin/
+.DS_Store
